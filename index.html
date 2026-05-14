@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certamen 2 - Calculadora de Presupuesto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <form id="calcForm">
+      <div class="parte1">
+        <h2>Simulador de Portafolio de inventario</h2>
+        <p>PixelLab - Agencia virtual</p>
+      </div>
+        <label>Nombre del Cliente: <input type="text" id="cliente" required></label>
+        <label>Presupuesto Total (CLP): <input type="number" id="presupuesto" min="1"></label>
+        
+        <div id="canalesContainer">
+            <div class="row header"><span>Canal</span><span>%</span><span>CPC</span></div>
+            <div class="canal-row">
+                <input type="text" value="Google Ads" class="name">
+                <input type="number" value="35" class="pct">
+                <input type="number" value="350" class="cpc">
+            </div>
+            <div class="canal-row">
+                <input type="text" value="Facebook Ads" class="name">
+                <input type="number" value="20" class="pct">
+                <input type="number" value="180" class="cpc">
+            </div>
+            <div class="canal-row">
+                <input type="text" value="Instagram Ads" class="name">
+                <input type="number" value="20" class="pct">
+                <input type="number" value="200" class="cpc">
+            </div>
+            <div class="canal-row">
+                <input type="text" value="TikTok Ads" class="name">
+                <input type="number" value="15" class="pct">
+                <input type="number" value="150" class="cpc">
+            </div>
+            <div class="canal-row">
+                <input type="text" value="Email Marketing" class="name">
+                <input type="number" value="10" class="pct">
+                <input type="number" value="50" class="cpc">
+            </div>
+        </div>
+
+        <button type="button" onclick="calcular()">Calcular distribución</button>
+        <div id="errorLog" class="error"></div>
+        <div id="resultado"></div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
